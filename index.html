@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Notes — Personal Portfolio</title>
+  <meta name="description" content="Projects, research, coursework, and personal work." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- red margin rule (the notebook spine) -->
+  <div class="margin-rule" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <p class="site-mark mono" id="site-mark">FIELD NOTES</p>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#coursework">Coursework</a>
+      <a href="#personal">Personal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <p class="mono eyebrow" id="hero-date"></p>
+      <h1 id="hero-name">Your Name</h1>
+      <p class="tagline" id="hero-tagline"></p>
+      <p class="intro" id="hero-intro"></p>
+      <div class="hero-links" id="hero-links"></div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-h">
+      <div class="section-label mono" aria-hidden="true">01 — PROJECTS</div>
+      <h2 id="projects-h">Projects</h2>
+      <p class="section-lede">Things I've built, broken, and rebuilt.</p>
+      <div class="filter-row" id="project-filters" role="group" aria-label="Filter projects by tag"></div>
+      <div class="card-grid" id="project-grid"></div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section" id="research" aria-labelledby="research-h">
+      <div class="section-label mono" aria-hidden="true">02 — RESEARCH</div>
+      <h2 id="research-h">Research</h2>
+      <p class="section-lede">Papers, posters, and questions I couldn't leave alone.</p>
+      <ol class="research-list" id="research-list"></ol>
+    </section>
+
+    <!-- ============ COURSEWORK ============ -->
+    <section class="section" id="coursework" aria-labelledby="coursework-h">
+      <div class="section-label mono" aria-hidden="true">03 — COURSEWORK</div>
+      <h2 id="coursework-h">Coursework</h2>
+      <p class="section-lede">Selected classes and the work that came out of them.</p>
+      <div id="coursework-terms"></div>
+    </section>
+
+    <!-- ============ PERSONAL ============ -->
+    <section class="section" id="personal" aria-labelledby="personal-h">
+      <div class="section-label mono" aria-hidden="true">04 — PERSONAL</div>
+      <h2 id="personal-h">Personal</h2>
+      <p class="section-lede">Off the transcript.</p>
+      <div class="card-grid personal-grid" id="personal-grid"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-h">
+      <div class="section-label mono" aria-hidden="true">05 — CONTACT</div>
+      <h2 id="contact-h">Get in touch</h2>
+      <p class="section-lede">
+        Email me at <a id="contact-email" href="#"></a> or use the form —
+        it's handled by a Cloudflare Function, no mail client needed.
+      </p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" required autocomplete="name" />
+        </div>
+        <div class="form-row">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" required autocomplete="email" />
+        </div>
+        <div class="form-row">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn" id="cf-submit">Send message</button>
+        <p class="form-status mono" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="mono" id="footer-line"></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
