@@ -6,10 +6,16 @@ A personal portfolio site for showing off projects, research, coursework, and pe
 
 ```
 portfolio/
-├── index.html              # page structure (rarely needs editing)
+├── index.html              # home page (name, intro, table of contents)
+├── projects.html           # projects listing
+├── research.html           # research listing
+├── coursework.html         # coursework listing
+├── personal.html           # personal listing
+├── contact.html            # contact form
+├── detail.html             # template for every item's own page
 ├── css/styles.css          # all styling
 ├── js/data.js              # ★ YOUR CONTENT LIVES HERE — edit this file
-├── js/main.js              # renders data.js onto the page
+├── js/main.js              # renders data.js onto every page
 ├── functions/
 │   └── api/contact.js      # Cloudflare Pages Function (contact form backend)
 └── README.md
@@ -17,7 +23,24 @@ portfolio/
 
 ## 1. Put in your content
 
-Open `js/data.js` and replace the placeholders: your name, tagline, intro, links, projects, research items, coursework, and personal items. Add or remove entries freely — the page, tag filters, and lists all regenerate automatically.
+Open `js/data.js` and replace the placeholders: your name, tagline, intro, links, projects, research items, coursework, and personal items. Add or remove entries freely — every listing page, tag filter, and detail page regenerates automatically.
+
+### Detail pages
+
+Every project, research, and personal item automatically gets its own page (e.g. `detail.html?type=projects&id=example-project-one` — the id comes from the title, or set a custom `slug`). The long-form content for that page goes in the item's `details` array, which supports:
+
+```js
+details: [
+  "A plain string is a paragraph.",
+  { h: "A section heading" },
+  { list: ["a bulleted", "list"] },
+  { img: "images/photo.jpg", alt: "what it shows", caption: "optional caption" },
+  { quote: "A pull quote." },
+],
+links: [{ label: "View on GitHub", url: "https://..." }],  // shown at the bottom
+```
+
+Put image files in an `images/` folder in the repo root.
 
 Optional: drop a `resume.pdf` in the repo root so the Resume button works.
 

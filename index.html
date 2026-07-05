@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Field Notes — Personal Portfolio</title>
   <meta name="description" content="Projects, research, coursework, and personal work." />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -13,20 +12,20 @@
     rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
-<body>
+<body data-page="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- red margin rule (the notebook spine) -->
   <div class="margin-rule" aria-hidden="true"></div>
 
   <header class="site-header">
-    <p class="site-mark mono" id="site-mark">FIELD NOTES</p>
-    <nav class="site-nav" aria-label="Sections">
-      <a href="#projects">Projects</a>
-      <a href="#research">Research</a>
-      <a href="#coursework">Coursework</a>
-      <a href="#personal">Personal</a>
-      <a href="#contact">Contact</a>
+    <a class="site-mark mono" href="index.html">FIELD NOTES</a>
+    <nav class="site-nav" aria-label="Pages">
+      <a href="projects.html" data-nav="projects">Projects</a>
+      <a href="research.html" data-nav="research">Research</a>
+      <a href="coursework.html" data-nav="coursework">Coursework</a>
+      <a href="personal.html" data-nav="personal">Personal</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
     </nav>
   </header>
 
@@ -43,8 +42,11 @@
     <!-- ============ PROJECTS ============ -->
     <section class="section" id="projects" aria-labelledby="projects-h">
       <div class="section-label mono" aria-hidden="true">01 — PROJECTS</div>
-      <h2 id="projects-h">Projects</h2>
-      <p class="section-lede">Things I've built, broken, and rebuilt.</p>
+      <div class="section-head">
+        <h2 id="projects-h">Projects</h2>
+        <a class="section-page-link mono" href="projects.html">Open page →</a>
+      </div>
+      <p class="section-lede">Things I've built, broken, and rebuilt. Click any card for the full write-up.</p>
       <div class="filter-row" id="project-filters" role="group" aria-label="Filter projects by tag"></div>
       <div class="card-grid" id="project-grid"></div>
     </section>
@@ -52,7 +54,10 @@
     <!-- ============ RESEARCH ============ -->
     <section class="section" id="research" aria-labelledby="research-h">
       <div class="section-label mono" aria-hidden="true">02 — RESEARCH</div>
-      <h2 id="research-h">Research</h2>
+      <div class="section-head">
+        <h2 id="research-h">Research</h2>
+        <a class="section-page-link mono" href="research.html">Open page →</a>
+      </div>
       <p class="section-lede">Papers, posters, and questions I couldn't leave alone.</p>
       <ol class="research-list" id="research-list"></ol>
     </section>
@@ -60,7 +65,10 @@
     <!-- ============ COURSEWORK ============ -->
     <section class="section" id="coursework" aria-labelledby="coursework-h">
       <div class="section-label mono" aria-hidden="true">03 — COURSEWORK</div>
-      <h2 id="coursework-h">Coursework</h2>
+      <div class="section-head">
+        <h2 id="coursework-h">Coursework</h2>
+        <a class="section-page-link mono" href="coursework.html">Open page →</a>
+      </div>
       <p class="section-lede">Selected classes and the work that came out of them.</p>
       <div id="coursework-terms"></div>
     </section>
@@ -68,15 +76,21 @@
     <!-- ============ PERSONAL ============ -->
     <section class="section" id="personal" aria-labelledby="personal-h">
       <div class="section-label mono" aria-hidden="true">04 — PERSONAL</div>
-      <h2 id="personal-h">Personal</h2>
-      <p class="section-lede">Off the transcript.</p>
+      <div class="section-head">
+        <h2 id="personal-h">Personal</h2>
+        <a class="section-page-link mono" href="personal.html">Open page →</a>
+      </div>
+      <p class="section-lede">Off the transcript. Click a card for the story.</p>
       <div class="card-grid personal-grid" id="personal-grid"></div>
     </section>
 
     <!-- ============ CONTACT ============ -->
     <section class="section" id="contact" aria-labelledby="contact-h">
       <div class="section-label mono" aria-hidden="true">05 — CONTACT</div>
-      <h2 id="contact-h">Get in touch</h2>
+      <div class="section-head">
+        <h2 id="contact-h">Get in touch</h2>
+        <a class="section-page-link mono" href="contact.html">Open page →</a>
+      </div>
       <p class="section-lede">
         Email me at <a id="contact-email" href="#"></a> or use the form —
         it's handled by a Cloudflare Function, no mail client needed.
