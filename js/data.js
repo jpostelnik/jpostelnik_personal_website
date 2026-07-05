@@ -89,51 +89,51 @@ const PROJECTS = [
 ];
 
 /* ---------- RESEARCH ---------- */
-const RESEARCH = [
-  {
-    title: "Title of a Paper, Poster, or Lab Project",
-    venue: "Course / Lab / Conference · 2026",
-    summary:
-      "One or two sentences on the question you investigated and what you found.",
-    links: [{ label: "Read the paper (PDF)", url: "" }],
-    details: [
-      { h: "Question" },
-      "What were you trying to find out, and why does it matter?",
-      { h: "Method" },
-      "How you approached it: data, experiments, analysis, tools.",
-      { h: "Findings" },
-      "What you found, stated plainly. Charts and figures can go in as images.",
-      { quote: "A memorable one-line takeaway from the work." },
-    ],
-  },
-  {
-    title: "Another Research Item",
-    venue: "Independent study · 2025",
-    summary:
-      "Keep these short — the goal is to make someone curious enough to click.",
-    links: [],
-    details: [
-      "Full write-up goes here.",
-    ],
-  },
-];
+// const RESEARCH = [
+//   {
+//     title: "Title of a Paper, Poster, or Lab Project",
+//     venue: "Course / Lab / Conference · 2026",
+//     summary:
+//       "One or two sentences on the question you investigated and what you found.",
+//     links: [{ label: "Read the paper (PDF)", url: "" }],
+//     details: [
+//       { h: "Question" },
+//       "What were you trying to find out, and why does it matter?",
+//       { h: "Method" },
+//       "How you approached it: data, experiments, analysis, tools.",
+//       { h: "Findings" },
+//       "What you found, stated plainly. Charts and figures can go in as images.",
+//       { quote: "A memorable one-line takeaway from the work." },
+//     ],
+//   },
+//   {
+//     title: "Another Research Item",
+//     venue: "Independent study · 2025",
+//     summary:
+//       "Keep these short — the goal is to make someone curious enough to click.",
+//     links: [],
+//     details: [
+//       "Full write-up goes here.",
+//     ],
+//   },
+// ];
 
 /* ---------- COURSEWORK ----------
    (Coursework stays as a single list page — no detail pages.) */
 const COURSEWORK = [
   {
-    term: "Fall 2026",
-    courses: [
-      { name: "Example Course 101", note: "Favorite topic or final project", link: "" },
-      { name: "Example Course 202", note: "", link: "" },
-    ],
-  },
-  {
     term: "Winter 2026",
     courses: [
-      { name: "Example Course 150", note: "Term paper on something cool", link: "" },
+      { name: "EECS 470: Computer Architecture", note: "", link: "" },
+      { name: "EECS 427: Very Large Scale Integrated Design", note: "", link: "" },
     ],
   },
+  // {
+  //   term: "Fall 2025",
+  //   courses: [
+  //     { name: "Example Course 150", note: "Term paper on something cool", link: "" },
+  //   ],
+  // },
 ];
 
 /* ---------- PERSONAL ---------- */

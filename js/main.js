@@ -40,7 +40,7 @@ function renderChrome() {
 
 /* ================= home ================= */
 function renderHome() {
-  document.title = `${SITE.name} — Field Notes`;
+  document.title = `${SITE.name} — Home`;
   $("#hero-name").textContent = SITE.name;
   $("#hero-tagline").textContent = SITE.tagline;
   $("#hero-intro").textContent = SITE.intro;

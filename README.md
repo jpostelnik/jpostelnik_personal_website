@@ -47,16 +47,16 @@ Optional: drop a `resume.pdf` in the repo root so the Resume button works.
 ## 2. Push to GitHub
 
 ```bash
-cd portfolio
+cd jpostelnik_personal_website
 git init
 git add .
-git commit -m "Initial portfolio"
+git commit -m "Initial jpostelnik_personal_website"
 ```
 
-Create a new repository on github.com (e.g. `portfolio`), then:
+Create a new repository on github.com (e.g. `jpostelnik_personal_website`), then:
 
 ```bash
-git remote add origin https://github.com/YOURUSERNAME/portfolio.git
+git remote add origin https://github.com/YOURUSERNAME/jpostelnik_personal_website.git
 git branch -M main
 git push -u origin main
 ```
@@ -65,14 +65,14 @@ git push -u origin main
 
 1. Sign in at dash.cloudflare.com (a free account is fine).
 2. Go to **Workers & Pages → Create → Pages → Connect to Git**.
-3. Authorize GitHub and select your `portfolio` repository.
+3. Authorize GitHub and select your `jpostelnik_personal_website` repository.
 4. Build settings — this is a plain static site, so:
    - **Framework preset:** None
    - **Build command:** *(leave empty)*
    - **Build output directory:** `/`
 5. Click **Save and Deploy**.
 
-You'll get a URL like `https://portfolio-xyz.pages.dev`. From now on, every `git push` to `main` redeploys the site automatically. The `functions/` directory is picked up automatically too — no extra config needed for the contact form endpoint.
+You'll get a URL like `jpostelnikpersonalwebsite.jonathan-775.workers.dev`. From now on, every `git push` to `main` redeploys the site automatically. The `functions/` directory is picked up automatically too — no extra config needed for the contact form endpoint.
 
 ### Custom domain (optional)
 
@@ -93,7 +93,7 @@ The form posts to `/api/contact`, served by `functions/api/contact.js`. It works
 
 ### Option B — store in Cloudflare KV
 
-1. In the Cloudflare dashboard: **Workers & Pages → KV → Create namespace** (e.g. `portfolio-messages`).
+1. In the Cloudflare dashboard: **Workers & Pages → KV → Create namespace** (e.g. `jpostelnik_personal_website-messages`).
 2. In your Pages project → **Settings → Bindings → Add → KV namespace**:
    - Variable name: `MESSAGES`
    - Namespace: the one you created
