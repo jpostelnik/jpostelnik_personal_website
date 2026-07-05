@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal — Field Notes</title>
+  <meta name="description" content="Hobbies and personal work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="personal">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- red margin rule (the notebook spine) -->
+  <div class="margin-rule" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="site-mark mono" href="index.html">FIELD NOTES</a>
+    <nav class="site-nav" aria-label="Pages">
+      <a href="projects.html" data-nav="projects">Projects</a>
+      <a href="research.html" data-nav="research">Research</a>
+      <a href="coursework.html" data-nav="coursework">Coursework</a>
+      <a href="personal.html" data-nav="personal">Personal</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section page-section" aria-labelledby="personal-h">
+      <div class="section-label mono" aria-hidden="true">04 — PERSONAL</div>
+      <h1 class="page-title" id="personal-h">Personal</h1>
+      <p class="section-lede">Off the transcript. Click a card for the story.</p>
+      <div class="card-grid personal-grid" id="personal-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="mono" id="footer-line"></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

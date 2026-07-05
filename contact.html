@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Field Notes</title>
+  <meta name="description" content="Get in touch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- red margin rule (the notebook spine) -->
+  <div class="margin-rule" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="site-mark mono" href="index.html">FIELD NOTES</a>
+    <nav class="site-nav" aria-label="Pages">
+      <a href="projects.html" data-nav="projects">Projects</a>
+      <a href="research.html" data-nav="research">Research</a>
+      <a href="coursework.html" data-nav="coursework">Coursework</a>
+      <a href="personal.html" data-nav="personal">Personal</a>
+      <a href="contact.html" data-nav="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section page-section" aria-labelledby="contact-h">
+      <div class="section-label mono" aria-hidden="true">05 — CONTACT</div>
+      <h1 class="page-title" id="contact-h">Get in touch</h1>
+      <p class="section-lede">
+        Email me at <a id="contact-email" href="#"></a> or use the form —
+        it's handled by a Cloudflare Function, no mail client needed.
+      </p>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" required autocomplete="name" />
+        </div>
+        <div class="form-row">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" required autocomplete="email" />
+        </div>
+        <div class="form-row">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn" id="cf-submit">Send message</button>
+        <p class="form-status mono" id="cf-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="mono" id="footer-line"></p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
